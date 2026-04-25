@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paul_Website</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/e6e9c82428.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <!-- PROFILE IMAGE (FIXED PATH) -->
+    <div class="header-profile">
+        <!-- CHANGE THIS IF YOU USE FOLDER -->
+        <img src="mypic.jpg/mypic.jpg" alt="Profile Picture">
+    </div>
+
+    <!-- LOGO -->
+    <a href="#home" class="logo">
+        Paul Gian <span>A. Somera Website</span>
+    </a>
+
+    <!-- HAMBURGER MENU -->
+    <div class="menu-toggle" id="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="gradient-btn">Contact Me</button>
+
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+    <div class="home-content">
+        <h1><span>Paul Gian A. Somera</span></h1>
+        <h3>I am <span>Web Developer</span></h3>
+
+        <p>
+            I am a student learning <strong>Web Development</strong>.
+            I enjoy creating websites, designing user-friendly interfaces, and building responsive web applications.
+        </p>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <div class="personal-info">
+        <h2>Personal Information</h2>
+        <p><strong>Name:</strong> Paul Gian A. Somera</p>
+        <p><strong>Age:</strong> 18</p>
+        <p><strong>Address:</strong> GEN M. NATIVIDAD, Nueva Ecija</p>
+        <p><strong>Birthday:</strong> OCTOBER 19, 2007</p>
+    </div>
+
+    <div class="about-content">
+        <h2>About <span>Me</span></h2>
+
+        <p>
+            I am a web developer skilled in building responsive and user-friendly websites.
+            I have a passion for clean code, problem-solving, and continuous learning.
+        </p>
+
+        <h2><span>Interests</span></h2>
+        <ul>
+            <li>Programming</li>
+            <li>Web Development</li>
+            <li>Problem Solving</li>
+            <li>UI/UX Design</li>
+        </ul>
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+
+    <h2 class="heading">Projects</h2>
+
+    <div class="projects-box">
+
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>This is my Website Developing HTML and CSS.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <form action="#">
+        <div class="input-group">
+
+            <div class="input-box">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email">
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Phone Number">
+            </div>
+
+        </div>
+
+        <div class="input-group-2">
+            <textarea placeholder="Your Message" cols="30" rows="10"></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </div>
+
+    </form>
+
+    <div style="text-align:center; margin-top:4rem; font-size:1.6rem;">
+        <p><strong>Email:</strong> paulsomera584@gmail.com</p>
+        <p><strong>Phone:</strong> 09761951280</p>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="social-icons">
+
+        <a href="https://www.facebook.com/PaulgianSomera" target="_blank">
+            <i class="fa-brands fa-square-facebook"></i>
+        </a>
+
+        <a href="https://www.instagram.com/gnplaglt" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+    </div>
+
+</footer>
+
+<!-- SCRIPT -->
+<script>
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
+
+menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>
